@@ -62,3 +62,21 @@
 @media (prefers-reduced-motion: reduce){
   .watch-frame img,.guide-card,.guide-card-thumb img{transition:none!important;transform:none!important}
 }
+
+/* Email sign-up box on guide pages */
+.guide-form label{display:block;color:var(--silver);font-size:.9375rem;margin-bottom:8px}
+.guide-form-row{display:flex;flex-wrap:wrap;gap:10px;max-width:600px}
+.guide-form input{flex:1 1 260px;min-width:0;min-height:56px;padding:0 16px;font:400 1rem var(--sans);color:var(--screen);background:#0d0d0d;border:1px solid #6b6b6b;border-radius:0}
+.guide-form input:focus-visible{outline:2px solid var(--screen);outline-offset:2px}
+.guide-form button{min-height:56px;flex:0 1 auto;cursor:pointer}.guide-form button:disabled{opacity:.6}
+.guide-form-msg{color:var(--screen);font-size:1.0625rem;line-height:1.5;margin-top:12px;max-width:44ch}.guide-form-msg:empty{display:none}
+.guide-form.sent>label,.guide-form.sent>.guide-form-row,.guide-form.sent>.guide-note{display:none}
+.guide-art{display:block;width:100%;height:auto;margin-bottom:26px;border:1px solid var(--hairline)}
+@media (min-width:1000px){
+  .guide-narrow:has(.guide-art){max-width:none}
+  .guide-hero--art{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:clamp(32px,4vw,64px);align-content:start}
+  .guide-hero--art>*{grid-column:1}.guide-hero--art>.idx{grid-column:1/-1;grid-row:1}
+  .guide-hero--art>.guide-art{grid-column:2;grid-row:2/span 5;margin:0;align-self:start}
+}
+.guide-langs{display:grid;gap:10px;justify-items:start}
+@media (max-width:599px){.guide-form-row{display:grid}.guide-langs{justify-items:stretch}}
